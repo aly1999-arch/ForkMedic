@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ForkMedic · Compare GitHub forks</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap row"><strong><svg viewBox="0 0 36 38" aria-hidden="true"><path d="M6 8v5q0 5 5 5h14q5 0 5-5V8M18 18v12" stroke="currentColor" stroke-width="3" fill="none"/><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="6" cy="5" r="4"/><circle cx="30" cy="5" r="4"/><circle cx="18" cy="33" r="4"/></g></svg>ForkMedic</strong><div class="row"><button id="example">Demo</button><button id="open">Open snapshot</button><input id="upload" type="file" accept=".json" hidden><a href="README.md">Guide ↗</a></div></div></header>
+<main class="wrap">
+<div class="intro"><h1>Which fork has the fix?</h1><p>Compare changed files, commit messages and reference edits before choosing what to test.</p></div>
+<form id="scan" class="panel">
+<div class="grid">
+<label>Repository, issue or pull request<input required id="target" placeholder="owner/repo or GitHub URL"></label>
+<label>Symptom or terms<input id="query" maxlength="400" placeholder="e.g. midnight timezone"></label>
+<label>Changed file <small>optional</small><input id="file" placeholder="src/date.js"></label>
+<button class="cta" id="go">Compare forks →</button><button type="button" id="stop" hidden>Stop</button>
+</div>
+<div class="row note"><span>Enter terms or a path for a repository. Issue and PR links also use the title.</span><button id="fill" type="button">Fill real example ↗</button></div>
+<details><summary>Choose forks and request limits</summary><div class="grid">
+<label>Specific forks <small>comma separated</small><input id="forks" placeholder="alice/repo, bob/repo"></label>
+<label>Order<select id="order"><option value="stargazers">Most stars</option><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="watchers">Watchers</option></select></label>
+<label>Fork limit<input id="limit" type="number" value="12" min="1" max="100"></label>
+<label>API budget<input id="budget" type="number" value="40" min="2" max="200"></label>
+</div></details></form>
+<div id="alert" role="status"></div>
+<section id="overview"></section>
+<div class="row"><h2>Ranked evidence</h2><div class="row"><label><input type="checkbox" id="positive"> Matches only</label><input type="search" id="find" aria-label="Filter by name or path" placeholder="Filter name or path"></div></div>
+<p class="note">Select a row to inspect. Check two boxes for a side-by-side comparison. Scores indicate evidence, never a guaranteed fix.</p>
+<div class="panel table"><table><thead><tr><th>Pair</th><th>Fork / branch</th><th>Evidence</th><th title="Commits ahead">Ahead</th><th title="Commits behind">Behind</th><th>Files</th><th>Last update</th></tr></thead>
+<tbody id="results"></tbody></table></div>
+<div class="row pair"><strong id="selected"></strong><button id="clear">Clear pair</button></div>
+<div id="details"></div>
+<footer class="row"><h2>Export sample</h2><div class="row"><button id="json">JSON</button><button id="md">Markdown</button><button id="html">HTML report</button></div></footer>
+<p class="note">Downloads include the full scan. Check paths and commit subjects before sharing. ForkMedic never runs code from a fork.</p>
+</main>
+<script src="core.js"></script>
+<script src="github.js"></script>
+<script src="report.js"></script>
+<script src="demo.js"></script>
+<script src="ui.js"></script>
+</html>

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "mode": "sample",
+  "base": "jlevy/the-art-of-command-line",
+  "at": "2026-12-27",
+  "file": "README-zh-tw.md",
+  "ref": "Recorded file metadata · five forks",
+  "query": "",
+  "requests": 8,
+  "rows": [
+    {
+      "name": "bermanto/the-art-of-command-line",
+      "stars": 124,
+      "pushed": "2015-07-26",
+      "behind": 803,
+      "mergeBase": "24832fe2e1798492e1af5ee07194662246aa5903",
+      "baseSha": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+      "headSha": "24832fe2e1798492e1af5ee07194662246aa5903",
+      "branch": "master",
+      "ahead": 0,
+      "files": 0,
+      "score": 0,
+      "reasons": [],
+      "risks": [
+        "803 upstream commits missing",
+        "No commits ahead of upstream"
+      ],
+      "matches": []
+    },
+    {
+      "name": "chusiang/the-art-of-command-line",
+      "stars": 17,
+      "pushed": "2015-12-23",
+      "behind": 610,
+      "mergeBase": "14bb1819e58402b8bb6e48a4cde18e6620eb0d3a",
+      "baseSha": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+      "headSha": "daf95b31cdf2d18422df81f8aeafc852285ae644",
+      "branch": "feature/zh-tw",
+      "ahead": 6,
+      "files": 11,
+      "score": 30,
+      "reasons": [
+        "Requested path changed"
+      ],
+      "risks": [
+        "610 upstream commits missing"
+      ],
+      "matches": [
+        {
+          "path": "README-zh-tw.md",
+          "added": 530,
+          "removed": 0,
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "name": "csvoss/the-art-of-command-line",
+      "stars": 16,
+      "pushed": "2015-06-16",
+      "behind": 1157,
+      "mergeBase": "732f8956c54f5018c354ff66ad9fca583f3cd3b7",
+      "baseSha": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+      "headSha": "732f8956c54f5018c354ff66ad9fca583f3cd3b7",
+      "branch": "master",
+      "ahead": 0,
+      "files": 0,
+      "score": 0,
+      "reasons": [],
+      "risks": [
+        "1157 upstream commits missing",
+        "No commits ahead of upstream"
+      ],
+      "matches": []
+    },
+    {
+      "name": "Ungsik-Yun/the-art-of-command-line",
+      "stars": 15,
+      "pushed": "2015-07-24",
+      "behind": 807,
+      "mergeBase": "6c8306cf38985ef07dcd2f9f91bd0c7d8c3c0a32",
+      "baseSha": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+      "headSha": "6c8306cf38985ef07dcd2f9f91bd0c7d8c3c0a32",
+      "branch": "master",
+      "ahead": 0,
+      "files": 0,
+      "score": 0,
+      "reasons": [],
+      "risks": [
+        "807 upstream commits missing",
+        "No commits ahead of upstream"
+      ],
+      "matches": []
+    },
+    {
+      "name": "japanihon/the-art-of-command-line",
+      "stars": 11,
+      "pushed": "2022-12-30",
+      "behind": 10,
+      "mergeBase": "4d9f5b90bc67b4f57c54ff1a1d05339a521dbf00",
+      "baseSha": "6b50745d2e788add2e8f1ed29010e72659a9a074",
+      "headSha": "4d9f5b90bc67b4f57c54ff1a1d05339a521dbf00",
+      "branch": "master",
+      "ahead": 0,
+      "files": 0,
+      "score": 0,
+      "reasons": [],
+      "risks": [
+        "10 upstream commits missing",
+        "No commits ahead of upstream"
+      ],
+      "matches": []
+    }
+  ]
+}
