@@ -1,6 +1,6 @@
-# ForkMedic
+![ForkMedic — a grafted pear branch bound with twine](graft.webp)
 
-**Find which fork is worth testing for a specific problem.** Search from an issue, a pull request, a filename or a symptom. See the evidence alongside missing upstream commits, changed build files and alternative forks with the same edit.
+**Has someone already fixed your bug in a fork?** Give ForkMedic an issue, a pull request, a filename or a symptom. It shows you which forks changed the relevant code, how far behind they are and where the same edit turns up twice.
 
 [Source ZIP](https://github.com/aly1999-arch/ForkMedic/archive/refs/heads/main.zip) · [Recorded example](sample.json) · [How to contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
 
@@ -72,6 +72,8 @@ Reference mode compares the net edits from the common ancestor of the base and r
 | npm run build | Generate a portable dashboard in reports/ForkMedic.html. |
 
 Exit 0 means the requested sample completed. Exit 2 indicates invalid input, an error, or partial coverage. A partial scan can still produce reports. Empty results do not prove no fork has a fix.
+
+![A gardener picking pears in a hillside orchard](orchard.webp)
 
 ## How to read the results
 
